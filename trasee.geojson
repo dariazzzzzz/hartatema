@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "trasee",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "Nume": "Traseu Tâmpa", "Descriere": "Traseu popular pe muntele Tâmpa, 960m altitudine.", "Imagine": "https://bloguldecalatorii.ro//wp-content/uploads/2015/02/harta-Tampa.jpg" }, "geometry": { "type": "LineString", "coordinates": [ [ 25.598, 45.639 ], [ 25.602, 45.641 ], [ 25.606, 45.643 ], [ 25.609, 45.645 ], [ 25.611, 45.647 ] ] } },
+{ "type": "Feature", "properties": { "Nume": "Traseu Postăvarul", "Descriere": "Traseu spre vârful Postăvarul, 1799m, cu vedere panoramică.", "Imagine": "https://instatravel.ro/wp-content/uploads/2021/10/partii-poiana-brasov-harta-2.jpg" }, "geometry": { "type": "LineString", "coordinates": [ [ 25.55, 45.59 ], [ 25.555, 45.595 ], [ 25.56, 45.6 ], [ 25.565, 45.605 ], [ 25.57, 45.61 ] ] } },
+{ "type": "Feature", "properties": { "Nume": "Traseu Piatra Mare", "Descriere": "Traseu spre masivul Piatra Mare, 1844m altitudine.", "Imagine": "https://www.zigzagpeharta.ro/wp-content/uploads/2022/08/IMG_8943.jpg" }, "geometry": { "type": "LineString", "coordinates": [ [ 25.72, 45.61 ], [ 25.715, 45.615 ], [ 25.71, 45.62 ], [ 25.705, 45.625 ], [ 25.7, 45.63 ] ] } }
+]
+}

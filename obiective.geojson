@@ -1,0 +1,17 @@
+{
+"type": "FeatureCollection",
+"name": "obiective",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "Nume": "Cetatea Brașovului", "Descriere": "Cetate medievală construită în secolul XIV pe Dealul Straja.", "Imagine": "https://upload.wikimedia.org/wikipedia/commons/5/55/20140628_Bra%C5%9Fov_12.jpg" }, "geometry": { "type": "Point", "coordinates": [ 25.5875, 45.6402 ] } },
+{ "type": "Feature", "properties": { "Nume": "Biserica Neagră", "Descriere": "Cea mai mare biserică gotică din România, construită în sec. XIV-XV.", "Imagine": "https://upload.wikimedia.org/wikipedia/commons/5/55/20140628_Bra%C5%9Fov_12.jpg" }, "geometry": { "type": "Point", "coordinates": [ 25.592, 45.6408 ] } },
+{ "type": "Feature", "properties": { "Nume": "Poarta Schei", "Descriere": "Una dintre cele 4 porți principale ale cetății medievale Brașov.", "Imagine": "https://upload.wikimedia.org/wikipedia/commons/5/55/20140628_Bra%C5%9Fov_12.jpg" }, "geometry": { "type": "Point", "coordinates": [ 25.5868, 45.6385 ] } },
+{ "type": "Feature", "properties": { "Nume": "Bastionul Țesătorilor", "Descriere": "Bastion medieval din sec. XV, azi muzeu al civilizației urbane.", "Imagine": "https://upload.wikimedia.org/wikipedia/commons/5/55/20140628_Bra%C5%9Fov_12.jpg" }, "geometry": { "type": "Point", "coordinates": [ 25.5842, 45.639 ] } },
+{ "type": "Feature", "properties": { "Nume": "Casa Mureșenilor", "Descriere": "Casa familiei Mureșianu, importantă pentru cultura română.", "Imagine": "https://upload.wikimedia.org/wikipedia/commons/5/55/20140628_Bra%C5%9Fov_12.jpg" }, "geometry": { "type": "Point", "coordinates": [ 25.593, 45.6415 ] } },
+{ "type": "Feature", "properties": { "Nume": "Poarta Ecaterinei", "Descriere": "Poartă medievală construită în 1559, simbol al orașului.", "Imagine": "https://upload.wikimedia.org/wikipedia/commons/5/55/20140628_Bra%C5%9Fov_12.jpg" }, "geometry": { "type": "Point", "coordinates": [ 25.5855, 45.6392 ] } },
+{ "type": "Feature", "properties": { "Nume": "Turnul Alb", "Descriere": "Turn de apărare medieval din sec. XV, restaurat în 1627.", "Imagine": "https://upload.wikimedia.org/wikipedia/commons/5/55/20140628_Bra%C5%9Fov_12.jpg" }, "geometry": { "type": "Point", "coordinates": [ 25.5848, 45.6395 ] } },
+{ "type": "Feature", "properties": { "Nume": "Turnul Negru", "Descriere": "Turn medieval din sec. XV, denumit după incendiul din 1689.", "Imagine": "https://upload.wikimedia.org/wikipedia/commons/5/55/20140628_Bra%C5%9Fov_12.jpg" }, "geometry": { "type": "Point", "coordinates": [ 25.5852, 45.6398 ] } },
+{ "type": "Feature", "properties": { "Nume": "Muzeul de Istorie", "Descriere": "Muzeu găzduit într-o fostă primărie din sec. XV.", "Imagine": "https://upload.wikimedia.org/wikipedia/commons/5/55/20140628_Bra%C5%9Fov_12.jpg" }, "geometry": { "type": "Point", "coordinates": [ 25.5915, 45.641 ] } },
+{ "type": "Feature", "properties": { "Nume": "Piața Sfatului", "Descriere": "Centrul istoric al Brașovului, înconjurat de clădiri medievale.", "Imagine": "https://upload.wikimedia.org/wikipedia/commons/5/55/20140628_Bra%C5%9Fov_12.jpg" }, "geometry": { "type": "Point", "coordinates": [ 25.591, 45.6407 ] } }
+]
+}
